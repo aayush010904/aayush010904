@@ -35,6 +35,9 @@ rows:
   - key: Frameworks.Data
     value: Scikit-learn, OpenCV, Pandas
 
+  - key: Desktop.Linux
+    value: GTK4, Libadwaita, GNOME Shell
+
   - key: Tools
     value: Git, Linux, Docker, VS Code
 
@@ -43,23 +46,10 @@ rows:
   - section: Interests
 
   - key: Domains
-    value: AI/ML, NLP, Computer Vision
+    value: AI/ML, NLP, Computer Vision, Linux
 
   - key: Currently
-    value: LLMs, RAG, Edge AI
-
-  - blank:
-
-  - section: Contact
-
-  - key: Portfolio
-    value: aayush-chauhan.vercel.app
-
-  - key: LinkedIn
-    value: linkedin.com/in/aayushchauhan019
-
-  - key: Email
-    value: aayushchauhan010@gmail.com
+    value: LLMs, RAG, Edge AI, Native Apps
 
   - blank:
 
@@ -85,3 +75,28 @@ rows:
 
   - key: Top Language
     value: "{{top_language}}"
+
+projects:
+  - repo: rag-document-qa
+    tagline: "Ask questions across legal, HR, and insurance documents with grounded AI citations."
+    tags: ["LLM", "RAG", "Vector DB", "Async"]
+
+  - repo: HaritaX
+    tagline: "Detects plant diseases from leaf photos using a hybrid CNN + Transformer ensemble."
+    tags: ["PyTorch", "CNN", "ViT", "CV"]
+
+  - repo: tokengoblin
+    tagline: "Native GNOME 49+ top-bar dashboard tracking AI coding agent tokens, cost, and quotas."
+    tags: ["GNOME", "Python", "100% Local"]
+
+  - repo: cadence
+    tagline: "Lightweight native Linux YouTube Music client with zero Electron or WebKit overhead."
+    tags: ["GTK4", "Libadwaita", "GStreamer"]
+
+  - repo: SaferoadAI
+    tagline: "Real-time road accident detection and instant alerting from live video feeds."
+    tags: ["YOLOv8", "OpenCV", "CV"]
+
+  - repo: Med-Summarise
+    tagline: "Turns dense medical Q&A transcripts into clear, patient-friendly summaries."
+    tags: ["NLP", "Transformers", "Web"]

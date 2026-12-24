@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148" width="420" height="148">
+<rect x="0.5" y="0.5" width="419" height="147" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<line x1="1" y1="38" x2="419" y2="38" stroke="#30363d" stroke-width="1"/>
+<text x="18" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5px" font-weight="700" fill="#ffa657"><tspan fill="#8b949e" font-weight="400">~/</tspan>HaritaX</text>
+<circle cx="369" cy="20" r="4" fill="#DA5B0B"/>
+<text x="402" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12px" fill="#8b949e">★ 2</text>
+<text x="18" y="68" fill="#c9d1d9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13px">Detects plant diseases from leaf photos using a</text>
+<text x="18" y="87" fill="#c9d1d9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13px">hybrid CNN + Transformer ensemble.</text>
+<rect x="18" y="110" width="65" height="22" rx="6" fill="#21262d" stroke="#30363d" stroke-width="0.8"/><text x="50.5" y="124.5" text-anchor="middle" fill="#a5d6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11px">PyTorch</text>
+<rect x="90" y="110" width="44" height="22" rx="6" fill="#21262d" stroke="#30363d" stroke-width="0.8"/><text x="112.0" y="124.5" text-anchor="middle" fill="#a5d6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11px">CNN</text>
+<rect x="141" y="110" width="44" height="22" rx="6" fill="#21262d" stroke="#30363d" stroke-width="0.8"/><text x="163.0" y="124.5" text-anchor="middle" fill="#a5d6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11px">ViT</text>
+<rect x="192" y="110" width="44" height="22" rx="6" fill="#21262d" stroke="#30363d" stroke-width="0.8"/><text x="214.0" y="124.5" text-anchor="middle" fill="#a5d6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11px">CV</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 939 622" width="939" height="622" font-family="ConsolasFallback, Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+text, tspan { white-space: pre; }
+</style>
+<rect x="0.5" y="0.5" width="938" height="621" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" rx="14"/>
+<line x1="1" y1="34" x2="938" y2="34" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="22" cy="17" r="5.5" fill="#ff5f56"/>
+<circle cx="40" cy="17" r="5.5" fill="#ffbd2e"/>
+<circle cx="58" cy="17" r="5.5" fill="#27c93f"/>
+<text x="469" y="21" text-anchor="middle" fill="#57606a" font-size="12px">aayush010904@github — neofetch</text>
+<text x="18" y="150" fill="#24292f">
+<tspan x="18" y="150">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣤⣤⣤⣤⣤⣶⣦⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀ </tspan>
+<tspan x="18" y="170">⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⡿⠛⠉⠙⠛⠛⠛⠛⠻⢿⣿⣷⣤⡀⠀⠀⠀⠀⠀ </tspan>
+<tspan x="18" y="190">⠀⠀⠀⠀⠀⠀⠀⠀⣼⣿⠋⠀⠀⠀⠀⠀⠀⠀⢀⣀⣀⠈⢻⣿⣿⡄⠀⠀⠀⠀ </tspan>
+<tspan x="18" y="210">⠀⠀⠀⠀⠀⠀⠀⣸⣿⡏⠀⠀⠀⣠⣶⣾⣿⣿⣿⠿⠿⠿⢿⣿⣿⣿⣄⠀⠀⠀ </tspan>
+<tspan x="18" y="230">⠀⠀⠀⠀⠀⠀⠀⣿⣿⠁⠀⠀⢰⣿⣿⣯⠁⠀⠀⠀⠀⠀⠀⠀⠈⠙⢿⣷⡄⠀ </tspan>
+<tspan x="18" y="250">⠀⠀⣀⣤⣴⣶⣶⣿⡟⠀⠀⠀⢸⣿⣿⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣷⠀ </tspan>
+<tspan x="18" y="270">⠀⢰⣿⡟⠋⠉⣹⣿⡇⠀⠀⠀⠘⣿⣿⣿⣿⣷⣦⣤⣤⣤⣶⣶⣶⣶⣿⣿⣿⠀ </tspan>
+<tspan x="18" y="290">⠀⢸⣿⡇⠀⠀⣿⣿⡇⠀⠀⠀⠀⠹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠃⠀ </tspan>
+<tspan x="18" y="310">⠀⣸⣿⡇⠀⠀⣿⣿⡇⠀⠀⠀⠀⠀⠉⠻⠿⣿⣿⣿⣿⡿⠿⠿⠛⢻⣿⡇⠀⠀ </tspan>
+<tspan x="18" y="330">⠀⣿⣿⠁⠀⠀⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣧⠀⠀ </tspan>
+<tspan x="18" y="350">⠀⣿⣿⠀⠀⠀⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⠀⠀ </tspan>
+<tspan x="18" y="370">⠀⣿⣿⠀⠀⠀⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⠀⠀ </tspan>
+<tspan x="18" y="390">⠀⢿⣿⡆⠀⠀⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⡇⠀⠀ </tspan>
+<tspan x="18" y="410">⠀⠸⣿⣧⡀⠀⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⠃⠀⠀ </tspan>
+<tspan x="18" y="430">⠀⠀⠛⢿⣿⣿⣿⣿⣇⠀⠀⠀⠀⠀⣰⣿⣿⣷⣶⣶⣶⣶⠶⠀⢠⣿⣿⠀⠀⠀ </tspan>
+<tspan x="18" y="450">⠀⠀⠀⠀⠀⠀⠀⣿⣿⠀⠀⠀⠀⠀⣿⣿⡇⠀⣽⣿⡏⠁⠀⠀⢸⣿⡇⠀⠀⠀ </tspan>
+<tspan x="18" y="470">⠀⠀⠀⠀⠀⠀⠀⣿⣿⠀⠀⠀⠀⠀⣿⣿⡇⠀⢹⣿⡆⠀⠀⠀⣸⣿⠇⠀⠀⠀ </tspan>
+<tspan x="18" y="490">⠀⠀⠀⠀⠀⠀⠀⢿⣿⣦⣄⣀⣠⣴⣿⣿⠁⠀⠈⠻⣿⣿⣿⣿⡿⠏⠀⠀⠀⠀ </tspan>
+<tspan x="18" y="510">⠀⠀⠀⠀⠀⠀⠀⠈⠛⠻⠿⠿⠿⠿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</tspan>
+</text>
+<text x="365" y="60" fill="#24292f" font-weight="bold">aayush010904@github<tspan font-weight="normal" fill="#8c959f"> -————————————————————————————————————-</tspan></text>
+<text x="365" y="80" fill="#24292f">. <tspan fill="#bc4c00">Name</tspan>:<tspan fill="#8c959f"> .............................. </tspan><tspan fill="#0969da">Aayush Chauhan</tspan></text>
+<text x="365" y="100" fill="#24292f">. <tspan fill="#bc4c00">Location</tspan>:<tspan fill="#8c959f"> ............................ </tspan><tspan fill="#0969da">Delhi, India</tspan></text>
+<text x="365" y="120" fill="#24292f">. <tspan fill="#bc4c00">Education</tspan>:<tspan fill="#8c959f"> ....... </tspan><tspan fill="#0969da">B.Tech ECE @ University of Delhi</tspan></text>
+<text x="365" y="140" fill="#24292f">. <tspan fill="#bc4c00">Minor</tspan>:<tspan fill="#8c959f"> ...................... </tspan><tspan fill="#0969da">AI &amp; Machine Learning</tspan></text>
+<text x="365" y="160" fill="#24292f">. <tspan fill="#bc4c00">Uptime</tspan>:<tspan fill="#8c959f"> .......................... </tspan><tspan fill="#0969da">3 years, 1 month</tspan></text>
+<text x="365" y="200" fill="#24292f" font-weight="bold">- Tech Stack<tspan font-weight="normal" fill="#8c959f"> -———————————————————————————————————————————-</tspan></text>
+<text x="365" y="220" fill="#24292f">. <tspan fill="#bc4c00">Languages.Programming</tspan>:<tspan fill="#8c959f"> ........... </tspan><tspan fill="#0969da">Python, C++, SQL</tspan></text>
+<text x="365" y="240" fill="#24292f">. <tspan fill="#bc4c00">Languages.Markup</tspan>:<tspan fill="#8c959f"> ...... </tspan><tspan fill="#0969da">HTML, CSS, LaTeX, Markdown</tspan></text>
+<text x="365" y="260" fill="#24292f">. <tspan fill="#bc4c00">Frameworks.AI</tspan>:<tspan fill="#8c959f"> ... </tspan><tspan fill="#0969da">PyTorch, TensorFlow, Transformers</tspan></text>
+<text x="365" y="280" fill="#24292f">. <tspan fill="#bc4c00">Frameworks.Data</tspan>:<tspan fill="#8c959f"> ..... </tspan><tspan fill="#0969da">Scikit-learn, OpenCV, Pandas</tspan></text>
+<text x="365" y="300" fill="#24292f">. <tspan fill="#bc4c00">Desktop.Linux</tspan>:<tspan fill="#8c959f"> ...... </tspan><tspan fill="#0969da">GTK4, Libadwaita, GNOME Shell</tspan></text>
+<text x="365" y="320" fill="#24292f">. <tspan fill="#bc4c00">Tools</tspan>:<tspan fill="#8c959f"> ................ </tspan><tspan fill="#0969da">Git, Linux, Docker, VS Code</tspan></text>
+<text x="365" y="360" fill="#24292f" font-weight="bold">- Interests<tspan font-weight="normal" fill="#8c959f"> -————————————————————————————————————————————-</tspan></text>
+<text x="365" y="380" fill="#24292f">. <tspan fill="#bc4c00">Domains</tspan>:<tspan fill="#8c959f"> ....... </tspan><tspan fill="#0969da">AI/ML, NLP, Computer Vision, Linux</tspan></text>
+<text x="365" y="400" fill="#24292f">. <tspan fill="#bc4c00">Currently</tspan>:<tspan fill="#8c959f"> ........ </tspan><tspan fill="#0969da">LLMs, RAG, Edge AI, Native Apps</tspan></text>
+<text x="365" y="440" fill="#24292f" font-weight="bold">- GitHub Stats<tspan font-weight="normal" fill="#8c959f"> -—————————————————————————————————————————-</tspan></text>
+<text x="365" y="460" fill="#24292f">. <tspan fill="#bc4c00">Repositories</tspan>:<tspan fill="#8c959f"> .................................. </tspan><tspan fill="#0969da">21</tspan></text>
+<text x="365" y="480" fill="#24292f">. <tspan fill="#bc4c00">Stars</tspan>:<tspan fill="#8c959f"> .......................................... </tspan><tspan fill="#0969da">8</tspan></text>
+<text x="365" y="500" fill="#24292f">. <tspan fill="#bc4c00">Forks</tspan>:<tspan fill="#8c959f"> .......................................... </tspan><tspan fill="#0969da">3</tspan></text>
+<text x="365" y="520" fill="#24292f">. <tspan fill="#bc4c00">Followers</tspan>:<tspan fill="#8c959f"> ...................................... </tspan><tspan fill="#0969da">5</tspan></text>
+<text x="365" y="540" fill="#24292f">. <tspan fill="#bc4c00">Following</tspan>:<tspan fill="#8c959f"> ...................................... </tspan><tspan fill="#0969da">2</tspan></text>
+<text x="365" y="560" fill="#24292f">. <tspan fill="#bc4c00">Contributions</tspan>:<tspan fill="#8c959f"> ................................ </tspan><tspan fill="#0969da">494</tspan></text>
+<text x="365" y="580" fill="#24292f">. <tspan fill="#bc4c00">Top Language</tspan>:<tspan fill="#8c959f"> .............................. </tspan><tspan fill="#0969da">Python</tspan></text>
+</svg>

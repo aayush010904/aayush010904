@@ -1,0 +1,13 @@
+background: "#f6f8fa"
+surface: "#ffffff"
+border: "#d0d7de"
+foreground: "#24292f"
+muted: "#57606a"
+key: "#bc4c00"
+value: "#0969da"
+dots: "#8c959f"
+pill_bg: "#eaeef2"
+font_size: 16
+line_height: 20
+ascii_gap: 50
+panel_width: 48
