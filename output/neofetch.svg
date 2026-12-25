@@ -48,10 +48,10 @@ text, tspan { white-space: pre; }
 <text x="365" y="400" fill="#c9d1d9">. <tspan fill="#ffa657">Currently</tspan>:<tspan fill="#616e7f"> ........ </tspan><tspan fill="#a5d6ff">LLMs, RAG, Edge AI, Native Apps</tspan></text>
 <text x="365" y="440" fill="#c9d1d9" font-weight="bold">- GitHub Stats<tspan font-weight="normal" fill="#616e7f"> -—————————————————————————————————————————-</tspan></text>
 <text x="365" y="460" fill="#c9d1d9">. <tspan fill="#ffa657">Repositories</tspan>:<tspan fill="#616e7f"> .................................. </tspan><tspan fill="#a5d6ff">21</tspan></text>
-<text x="365" y="480" fill="#c9d1d9">. <tspan fill="#ffa657">Stars</tspan>:<tspan fill="#616e7f"> .......................................... </tspan><tspan fill="#a5d6ff">8</tspan></text>
-<text x="365" y="500" fill="#c9d1d9">. <tspan fill="#ffa657">Forks</tspan>:<tspan fill="#616e7f"> .......................................... </tspan><tspan fill="#a5d6ff">3</tspan></text>
+<text x="365" y="480" fill="#c9d1d9">. <tspan fill="#ffa657">Stars</tspan>:<tspan fill="#616e7f"> ......................................... </tspan><tspan fill="#a5d6ff">21</tspan></text>
+<text x="365" y="500" fill="#c9d1d9">. <tspan fill="#ffa657">Forks</tspan>:<tspan fill="#616e7f"> .......................................... </tspan><tspan fill="#a5d6ff">5</tspan></text>
 <text x="365" y="520" fill="#c9d1d9">. <tspan fill="#ffa657">Followers</tspan>:<tspan fill="#616e7f"> ...................................... </tspan><tspan fill="#a5d6ff">5</tspan></text>
 <text x="365" y="540" fill="#c9d1d9">. <tspan fill="#ffa657">Following</tspan>:<tspan fill="#616e7f"> ...................................... </tspan><tspan fill="#a5d6ff">2</tspan></text>
-<text x="365" y="560" fill="#c9d1d9">. <tspan fill="#ffa657">Contributions</tspan>:<tspan fill="#616e7f"> ................................ </tspan><tspan fill="#a5d6ff">494</tspan></text>
+<text x="365" y="560" fill="#c9d1d9">. <tspan fill="#ffa657">Contributions</tspan>:<tspan fill="#616e7f"> ................................ </tspan><tspan fill="#a5d6ff">504</tspan></text>
 <text x="365" y="580" fill="#c9d1d9">. <tspan fill="#ffa657">Top Language</tspan>:<tspan fill="#616e7f"> .............................. </tspan><tspan fill="#a5d6ff">Python</tspan></text>
 </svg>
