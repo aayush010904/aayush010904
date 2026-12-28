@@ -7,6 +7,13 @@ key: "#bc4c00"
 value: "#0969da"
 dots: "#8c959f"
 pill_bg: "#eaeef2"
+ring_track: "#dfe4ea"
+heatmap:
+  - "#ebedf0"
+  - "#9be9a8"
+  - "#40c463"
+  - "#30a14e"
+  - "#216e39"
 font_size: 16
 line_height: 20
 ascii_gap: 50

@@ -58,20 +58,11 @@ rows:
   - key: Repositories
     value: "{{repos}}"
 
-  - key: Stars
-    value: "{{stars}}"
+  - key: Stars / Forks
+    value: "{{stars}} ★ · {{forks}} ⑂"
 
-  - key: Forks
-    value: "{{forks}}"
-
-  - key: Followers
-    value: "{{followers}}"
-
-  - key: Following
-    value: "{{following}}"
-
-  - key: Contributions
-    value: "{{contributions}}"
+  - key: Followers / Following
+    value: "{{followers}} · {{following}}"
 
   - key: Top Language
     value: "{{top_language}}"
