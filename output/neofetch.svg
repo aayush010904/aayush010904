@@ -54,12 +54,12 @@ text, tspan { white-space: pre; }
 <line x1="20" y1="554" x2="919" y2="554" stroke="#30363d" stroke-width="1"/>
 <text x="26" y="580" fill="#8b949e" font-size="11px" font-weight="600">GITHUB RANK</text>
 <circle cx="68.0" cy="638.0" r="34.0" fill="none" stroke="#21262d" stroke-width="5"/>
-<circle cx="68.0" cy="638.0" r="34.0" fill="none" stroke="#39d353" stroke-width="5" stroke-dasharray="69.9 143.8" stroke-linecap="round" transform="rotate(-90 68.0 638.0)"/>
+<circle cx="68.0" cy="638.0" r="34.0" fill="none" stroke="#39d353" stroke-width="5" stroke-dasharray="69.9 143.7" stroke-linecap="round" transform="rotate(-90 68.0 638.0)"/>
 <text x="68.0" y="644.0" text-anchor="middle" fill="#c9d1d9" font-size="20px" font-weight="700">B-</text>
 <text x="68.0" y="688.0" text-anchor="middle" fill="#8b949e" font-size="10.5px">Top 67%</text>
 <g font-size="12.5px">
 <text x="128" y="612" fill="#8b949e">Commits (yr)</text>
-<text x="284" y="612" text-anchor="end" fill="#a5d6ff" font-weight="600">550</text>
+<text x="284" y="612" text-anchor="end" fill="#a5d6ff" font-weight="600">551</text>
 <text x="128" y="634" fill="#8b949e">Pull Requests</text>
 <text x="284" y="634" text-anchor="end" fill="#a5d6ff" font-weight="600">4</text>
 <text x="128" y="656" fill="#8b949e">Issues Opened</text>
@@ -68,8 +68,8 @@ text, tspan { white-space: pre; }
 <text x="284" y="678" text-anchor="end" fill="#a5d6ff" font-weight="600">2</text>
 </g>
 <line x1="302" y1="574" x2="302" y2="700.0" stroke="#30363d" stroke-width="1" stroke-dasharray="2 3"/>
-<text x="319.5" y="580" fill="#c9d1d9" font-size="11.5px" font-weight="600">559 contributions <tspan fill="#8b949e" font-weight="400">in the last year</tspan></text>
-<text x="915" y="580" text-anchor="end" fill="#8b949e" font-size="11px">Streak: <tspan fill="#ffa657" font-weight="600">4d</tspan></text>
+<text x="319.5" y="580" fill="#c9d1d9" font-size="11.5px" font-weight="600">560 contributions <tspan fill="#8b949e" font-weight="400">in the last year</tspan></text>
+<text x="915" y="580" text-anchor="end" fill="#8b949e" font-size="11px">Streak: <tspan fill="#ffa657" font-weight="600">5d</tspan></text>
 <text x="319.5" y="598.0" fill="#8b949e" font-size="10.5px">Jan</text>
 <text x="365.5" y="598.0" fill="#8b949e" font-size="10.5px">Feb</text>
 <text x="411.5" y="598.0" fill="#8b949e" font-size="10.5px">Mar</text>
@@ -440,7 +440,7 @@ text, tspan { white-space: pre; }
 <circle cx="899.0" cy="668.0" r="4.0" fill="#26a641"/>
 <circle cx="899.0" cy="679.5" r="4.0" fill="#39d353"/>
 <circle cx="910.5" cy="610.5" r="4.0" fill="#39d353"/>
-<circle cx="910.5" cy="622.0" r="3.1" fill="#21262d"/>
+<circle cx="910.5" cy="622.0" r="4.0" fill="#0e4429"/>
 <text x="816.5" y="699.5" text-anchor="end" fill="#8b949e" font-size="10px">Less</text>
 <circle cx="826.8" cy="696.2" r="2.9" fill="#21262d"/>
 <circle cx="838.2" cy="696.2" r="3.8" fill="#0e4429"/>
